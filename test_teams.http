@@ -1,0 +1,15 @@
+###
+# Kaikki joukkueet
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/teams
+
+###
+# Joukkueen haku id:n mukaan
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/teams/11
+
+###
+# Otteluiden haku joukkueen mukaan id:n perusteella
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games/11
+
+###
+# Otteluiden haku kotijoukkueen mukaan id:n perusteella
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games/home/11

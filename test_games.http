@@ -1,0 +1,11 @@
+###
+# Kaikki ottelut
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games
+
+###
+# Otteluiden haku joukkueen mukaan
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games/14
+
+###
+# Otteluiden haku kotijoukkueen mukaan
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games/home/14

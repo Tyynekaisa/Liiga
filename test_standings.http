@@ -1,0 +1,2 @@
+# Sarjataulukko
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}

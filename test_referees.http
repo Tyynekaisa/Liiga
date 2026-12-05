@@ -1,0 +1,34 @@
+###
+# Kaikki tuomarit
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/referees
+
+###
+# Tuomarin haku id:n mukaan
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/referees/5
+
+###
+# Uuden tuomarin lisääminen
+POST http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/referees
+Content-Type: application/json
+
+{
+  "sukunimi": "",
+  "etunimi": "",
+  "syntymapaiva": "2026-01-01"
+}
+
+###
+# Tuomarin tietojen muokkaaminen id:n perusteella
+PUT http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/referees/20
+Content-Type: application/json
+
+{
+  "sukunimi": "",
+  "etunimi": "",
+  "syntymapaiva": "2026-01-01"
+}
+
+###
+# Tuomarin poistaminen id:n perusteella
+DELETE http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/referees/20
+
