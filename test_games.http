@@ -4,8 +4,16 @@ GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games
 
 ###
 # Otteluiden haku joukkueen mukaan
-GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games/14
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games/12
 
 ###
 # Otteluiden haku kotijoukkueen mukaan
-GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games/home/14
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games/home/11
+
+###
+# Otteluiden haku päivämäärän mukaan
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games/date/2025-09-23
+
+###
+# Otteluiden haku tuomarin mukaan
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games/referee/8
