@@ -1,2 +1,6 @@
 # Sarjataulukko
 GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}
+
+###
+# Sarjataulukko joukkueen mukaan
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/Lukko

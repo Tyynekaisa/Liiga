@@ -12,23 +12,23 @@ POST http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/referees
 Content-Type: application/json
 
 {
-  "sukunimi": "",
-  "etunimi": "",
-  "syntymapaiva": "2026-01-01"
+  "sukunimi": "Kova",
+  "etunimi": "Joonas",
+  "syntymapaiva": "1990-02-02"
 }
 
 ###
 # Tuomarin tietojen muokkaaminen id:n perusteella
-PUT http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/referees/20
+PUT http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/referees/19
 Content-Type: application/json
 
 {
-  "sukunimi": "",
-  "etunimi": "",
-  "syntymapaiva": "2026-01-01"
+  "sukunimi": "Mäkelä",
+  "etunimi": "Seppo",
+  "syntymapaiva": "1948-09-09"
 }
 
 ###
 # Tuomarin poistaminen id:n perusteella
-DELETE http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/referees/20
+DELETE http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/referees/22
 
