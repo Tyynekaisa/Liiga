@@ -3,13 +3,33 @@
 GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/teams
 
 ###
-# Joukkueen haku id:n mukaan
-GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/teams/11
+# Joukkueen haku nimen mukaan
+GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/teams/Pelicans
 
 ###
-# Otteluiden haku joukkueen mukaan id:n perusteella
-GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games/11
+# Uuden joukkueen perustaminen
+POST http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/teams
+Content-Type: application/json
+
+{
+  "nimi": "Eurajoen Lätkä",
+  "kotipaikka": "Eurajoki",
+  "perustamisvuosi": 1984,
+  "kotikentta": "Westinghouse Areena"
+}
 
 ###
-# Otteluiden haku kotijoukkueen mukaan id:n perusteella
-GET http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/games/home/11
+# Joukkueen tietojen muokkaaminen
+PUT http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/teams/21
+Content-Type: application/json
+
+{
+  "nimi": "Lätkä",
+  "kotipaikka": "Eurajoki",
+  "perustamisvuosi": 1984,
+  "kotikentta": "Westinghouse Areena"
+}
+
+###
+# Joukkueen poistaminen id:n perusteella
+DELETE http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/teams/22
