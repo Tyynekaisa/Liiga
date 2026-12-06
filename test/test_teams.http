@@ -32,4 +32,4 @@ Content-Type: application/json
 
 ###
 # Joukkueen poistaminen id:n perusteella
-DELETE http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/teams/22
+DELETE http://{{$dotenv SERVERNAME}}:{{$dotenv SERVERPORT}}/api/teams/21

@@ -5,7 +5,7 @@ import { Standing } from './Standing'
 
 const router = Router()
 
-// GET sarjataulukko
+// GET standings
 router.get('/', (req: Request, res: Response) => {
   const queryStr = `
     SELECT
@@ -91,7 +91,7 @@ router.get('/', (req: Request, res: Response) => {
   })
 })
 
-// GET sarjataulukon rivi yksittäisen joukkueen mukaan
+// GET a row by team name
 router.get('/:teamName', (req: Request, res: Response) => {
   const teamName = req.params.teamName as string
 

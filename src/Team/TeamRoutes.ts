@@ -20,13 +20,14 @@ router.get('/', (req: Request, res: Response) => {
       const teams: Team[] = rows.map(
         (row: RowDataPacket) => new Team(row.id, row.nimi, row.kotipaikka, row.perustamisvuosi, row.kotikentta),
       )
+      const sortedTeams = [...teams].sort((a, b) => a.nimi.localeCompare(b.nimi, 'fi'))
       console.log('\n********************************************************************')
       console.log('*                            JOUKKUEET                             *')
       console.log('********************************************************************')
       console.log()
       console.log('NIMI         KOTIPAIKKA      PERUSTAMISVUOSI   KOTIKENTTÄ')
       console.log('--------------------------------------------------------------------')
-      teams.forEach((t: Team) => console.log(t.toString()))
+      sortedTeams.forEach((t: Team) => console.log(t.toString()))
       console.log('--------------------------------------------------------------------')
       res.json(teams)
     },
